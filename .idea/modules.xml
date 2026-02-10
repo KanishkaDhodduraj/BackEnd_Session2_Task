@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arithmetic_Operators/Arithmetic_Operators.iml" filepath="$PROJECT_DIR$/Arithmetic_Operators/Arithmetic_Operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/BackEnd_Session_2_Tasks.iml" filepath="$PROJECT_DIR$/.idea/BackEnd_Session_2_Tasks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Leap_year/Leap_year.iml" filepath="$PROJECT_DIR$/Leap_year/Leap_year.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Swapping/Swapping.iml" filepath="$PROJECT_DIR$/Swapping/Swapping.iml" />
+    </modules>
+  </component>
+</project>
